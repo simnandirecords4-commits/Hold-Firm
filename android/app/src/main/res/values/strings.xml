@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">HOLDFIRM</string>
+    <string name="title_activity_main">HOLDFIRM</string>
+    <string name="package_name">app.holdfirm.focus</string>
+    <string name="custom_url_scheme">app.holdfirm.focus</string>
+</resources>

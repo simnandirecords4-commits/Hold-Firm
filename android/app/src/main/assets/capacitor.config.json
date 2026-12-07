@@ -1,0 +1,15 @@
+{
+	"appId": "app.holdfirm.focus",
+	"appName": "HOLDFIRM",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https",
+		"iosScheme": "capacitor"
+	},
+	"plugins": {
+		"Keyboard": {
+			"resize": "body",
+			"style": "dark"
+		}
+	}
+}

@@ -1,0 +1,10 @@
+{
+  "name": "HOLDFIRM — Reclaim Your Focus",
+  "description": "A private, on-device streak tracker, urge-surfing panic timer, pattern analyzer, and Scripture-anchored lockdown tool.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
